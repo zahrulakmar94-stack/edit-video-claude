@@ -13,6 +13,19 @@ Last play section from 17.0 s: INGAT · Sarung tangan, postur, jarak dari mesin
 
 End card: 01 Ambil part dekat badan, jangan hulur terlalu jauh; 02 Henti mesin dulu kalau part tersekat di piring; 03 Pakai sarung tangan bila pegang part; 04 Asingkan reject dalam bakul berlabel; 05 Angkat bakul berat dengan lutut bengkok
 
+## IMG_8234
+| # | Time | Pill before it | Title | Box (ring) | Block A | Block B | KENAPA |
+|---|---|---|---|---|---|---|---|
+| 1 | 1.0 s | PERHATI · Kawasan pembungkusan washer | Pelindung telinga | 1005,165,1135,315 (green) | BETUL: Penyumbat telinga dipakai di telinga kanan. | INGAT: Telinga kiri tak nampak dalam video. Pakai di kedua-dua belah dan pastikan masuk betul-betul. | Tahap bunyi di sini tak dapat diukur dari video. Kalau kawasan ini wajib pelindung telinga, pakai sepanjang masa. Pendengaran yang rosak tak boleh pulih. |
+| 2 | 3.0 s | SELAMAT · Susun washer pakai sarung tangan | Sarung tangan untuk washer | 850,740,1270,990 (green) | BETUL: Sarung tangan dipakai semasa susun washer. Tangan terlindung daripada tepi yang tajam. | INGAT: Tukar sarung tangan yang koyak atau berminyak. Sarung tangan kain jangan dekat bahagian yang berputar. | Tepi washer logam boleh tajam. Luka kecil di jari mudah berlaku bila susun washer banyak kali sehari. |
+| 3 | 5.0 s | BAHAYA · Jam tangan dekat conveyor | Jam tangan semasa kerja | 870,690,1000,810 (red) | SALAH: Jam tangan dipakai semasa tangan bekerja di atas conveyor. | BETUL: Tanggalkan jam, cincin dan gelang sebelum mula kerja. Simpan di loker. | Video tak tunjuk sama ada belt sedang bergerak. Kalau bergerak, jam atau sarung tangan boleh tersangkut di roller dan tarik tangan masuk. |
+| 4 | 6.0 s | INGAT · Bakul reject di bawah conveyor | Asingkan barang reject | 1100,795,1910,1075 (green) | BETUL: Washer untuk replating diletak dalam bakul berlabel. Barang baik dan reject tak bercampur. | INGAT: Jangan isi bakul sampai penuh. Angkat dengan lutut bengkok dan belakang lurus, atau minta kawan tolong. | Bakul penuh washer logam memang berat. Angkat dari bawah conveyor sambil membongkok boleh cederakan belakang. |
+| 5 | 8.0 s | PERHATI · Kipas dekat conveyor | Kipas di tepi conveyor | 1570,0,1920,1080 (amber) | PERHATI: Kipas berdiri diletak rapat dengan conveyor. Gril pelindung ada. | BETUL: Jangan masukkan jari atau barang ke dalam gril. Pastikan wayar kipas tak melintang di laluan. | Wayar kipas tak nampak dalam video. Wayar di lantai boleh buat orang tersadung, dan gril yang rosak boleh cederakan jari. |
+
+Last play section from 8.0 s: INGAT · Pakai PPE, tanggalkan jam
+
+End card: 01 Pakai penyumbat telinga di kedua-dua belah telinga; 02 Pakai sarung tangan bila pegang washer; 03 Tanggalkan jam dan barang kemas sebelum kerja; 04 Angkat bakul berat dengan lutut bengkok; 05 Jauhkan jari dan wayar dari kipas
+
 ## IMG_8235
 | # | Time | Pill before it | Title | Box (ring) | Block A | Block B | KENAPA |
 |---|---|---|---|---|---|---|---|
@@ -127,13 +140,13 @@ End card: 01 Tangan keluar dari acuan sebelum tekan butang; 02 Kenal fungsi buta
 |---|---|---|---|---|---|---|---|
 | 1 | 1.0 s | SELAMAT · Penyumbat telinga dipakai | Penyumbat telinga dan anting | 90,130,240,420 (green) | BETUL: Penyumbat telinga dipakai. | SALAH: Ada anting-anting di telinga. Tanggalkan barang kemas sebelum kerja di mesin. | Barang kemas boleh tersangkut pada mesin atau alat. Penyumbat telinga lindungi pendengaran daripada bunyi mesin tekan. |
 | 2 | 3.0 s | BAHAYA · Tangan atas acuan | Tangan di atas acuan | 700,40,1500,720 (red) | BAHAYA: Tangan diletak rata di atas acuan bawah, terus di bawah acuan atas. | BETUL: Tangan masuk hanya bila mesin berhenti sepenuhnya. Keluarkan tangan sebelum tekan butang. | Video tak tunjuk sama ada mesin dihalang daripada bergerak. Acuan tekan boleh hancurkan jari dalam sekelip mata. |
-| 3 | 11.0 s | INGAT · Tekan butang hijau | Butang hijau dan merah | 380,620,960,1080 (blue) | KENAL: Tangan tekan butang hijau. Butang merah ada di bawahnya. | BETUL: Tahu butang mana untuk henti mesin. Tangan sebelah lagi juga mesti jauh dari acuan. | Video tak tunjuk sama ada mesin perlu dua tangan untuk jalan. Tanya penyelia fungsi setiap butang. |
-| 4 | 12.0 s | BAHAYA · Acuan atas turun | Acuan atas turun | 860,40,1900,640 (red) | BAHAYA: Acuan atas turun dan menekan bahan pada acuan bawah. | BETUL: Pastikan kedua-dua tangan keluar dan jauh dari acuan sebelum tekan butang. | Satu kitaran tekan berlaku dalam sekelip mata. Tangan yang masih di bawah tak sempat ditarik keluar. |
-| 5 | 17.0 s | PERHATI · Tangan ke acuan lagi | Guna alat, bukan jari | 1000,260,1700,900 (amber) | PERHATI: Setiap kitaran, tangan masuk ke acuan untuk letak dan ambil part. | BETUL: Kalau disediakan, guna penyepit atau alat magnet. Tanya penyelia alat yang sesuai. | Lagi kerap tangan masuk ke acuan, lagi tinggi risiko. Alat tangan jauhkan jari dari bahagian yang menekan. |
+| 3 | 4.0 s | PERHATI · Bahan atas acuan bawah | Bahan berganda | 740,420,1600,820 (amber) | BAHAYA: Dua keping bahan melekat dan masuk ke acuan serentak. | BETUL: Semak setiap kali, satu keping sahaja atas acuan. Asingkan bahan yang melekat sebelum letak. | Tebal berganda boleh buat acuan atau part pecah dan serpihan tercampak keluar. Video ini tak tunjuk bahan berganda, tapi semak setiap kitaran. |
+| 4 | 11.0 s | INGAT · Tekan butang hijau | Butang hijau dan merah | 380,620,960,1080 (blue) | KENAL: Tangan tekan butang hijau. Butang merah ada di bawahnya. | BETUL: Tahu butang mana untuk henti mesin. Tangan sebelah lagi juga mesti jauh dari acuan. | Video tak tunjuk sama ada mesin perlu dua tangan untuk jalan. Tanya penyelia fungsi setiap butang. |
+| 5 | 12.0 s | BAHAYA · Acuan atas turun | Acuan atas turun | 860,40,1900,640 (red) | BAHAYA: Acuan atas turun dan menekan bahan pada acuan bawah. | BETUL: Pastikan kedua-dua tangan keluar dan jauh dari acuan sebelum tekan butang. | Satu kitaran tekan berlaku dalam sekelip mata. Tangan yang masih di bawah tak sempat ditarik keluar. |
 
-Last play section from 17.0 s: INGAT · Tangan keluar sebelum tekan
+Last play section from 12.0 s: INGAT · Satu keping, tangan keluar
 
-End card: 01 Tangan keluar dari acuan sebelum tekan butang; 02 Kenal fungsi butang hijau dan merah; 03 Tanggalkan anting dan barang kemas; 04 Pakai penyumbat telinga sepanjang masa; 05 Guna penyepit atau alat magnet kalau ada
+End card: 01 Pastikan satu keping bahan sahaja setiap kali; 02 Tangan keluar dari acuan sebelum tekan butang; 03 Kenal fungsi butang hijau dan merah; 04 Tanggalkan anting dan barang kemas; 05 Pakai penyumbat telinga sepanjang masa
 
 ## IMG_8249
 | # | Time | Pill before it | Title | Box (ring) | Block A | Block B | KENAPA |

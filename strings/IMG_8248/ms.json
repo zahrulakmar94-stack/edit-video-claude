@@ -13,6 +13,10 @@
       "text": "Tangan atas acuan"
     },
     {
+      "tag": "PERHATI",
+      "text": "Bahan atas acuan bawah"
+    },
+    {
       "tag": "INGAT",
       "text": "Tekan butang hijau"
     },
@@ -21,12 +25,8 @@
       "text": "Acuan atas turun"
     },
     {
-      "tag": "PERHATI",
-      "text": "Tangan ke acuan lagi"
-    },
-    {
       "tag": "INGAT",
-      "text": "Tangan keluar sebelum tekan"
+      "text": "Satu keping, tangan keluar"
     }
   ],
   "freezes": [
@@ -47,6 +47,14 @@
       "why": "Video tak tunjuk sama ada mesin dihalang daripada bergerak. Acuan tekan boleh hancurkan jari dalam sekelip mata."
     },
     {
+      "title": "Bahan berganda",
+      "a_label": "BAHAYA",
+      "a": "Dua keping bahan melekat dan masuk ke acuan serentak.",
+      "b_label": "BETUL",
+      "b": "Semak setiap kali, satu keping sahaja atas acuan. Asingkan bahan yang melekat sebelum letak.",
+      "why": "Tebal berganda boleh buat acuan atau part pecah dan serpihan tercampak keluar. Video ini tak tunjuk bahan berganda, tapi semak setiap kitaran."
+    },
+    {
       "title": "Butang hijau dan merah",
       "a_label": "KENAL",
       "a": "Tangan tekan butang hijau. Butang merah ada di bawahnya.",
@@ -61,21 +69,13 @@
       "b_label": "BETUL",
       "b": "Pastikan kedua-dua tangan keluar dan jauh dari acuan sebelum tekan butang.",
       "why": "Satu kitaran tekan berlaku dalam sekelip mata. Tangan yang masih di bawah tak sempat ditarik keluar."
-    },
-    {
-      "title": "Guna alat, bukan jari",
-      "a_label": "PERHATI",
-      "a": "Setiap kitaran, tangan masuk ke acuan untuk letak dan ambil part.",
-      "b_label": "BETUL",
-      "b": "Kalau disediakan, guna penyepit atau alat magnet. Tanya penyelia alat yang sesuai.",
-      "why": "Lagi kerap tangan masuk ke acuan, lagi tinggi risiko. Alat tangan jauhkan jari dari bahagian yang menekan."
     }
   ],
   "end_points": [
+    "Pastikan satu keping bahan sahaja setiap kali",
     "Tangan keluar dari acuan sebelum tekan butang",
     "Kenal fungsi butang hijau dan merah",
     "Tanggalkan anting dan barang kemas",
-    "Pakai penyumbat telinga sepanjang masa",
-    "Guna penyepit atau alat magnet kalau ada"
+    "Pakai penyumbat telinga sepanjang masa"
   ]
 }
