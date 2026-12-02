@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "DANGER",
+      "text": "Hand into the die"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands on the buttons"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Spanner on the machine"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Hand into the die again"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands out before pressing"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Hand goes into the die",
+      "a_label": "DANGER",
+      "a": "A hand goes into the die area to place or remove a part.",
+      "b_label": "RIGHT",
+      "b": "Put your hand in only when the machine has fully stopped. Take it out before pressing the button.",
+      "why": "The video doesn't show if the machine is blocked from moving. A press die can crush fingers in a split second."
+    },
+    {
+      "title": "Both hands on the buttons",
+      "a_label": "KNOW",
+      "a": "The control box has two green buttons at the ends and one red button in the middle.",
+      "b_label": "RIGHT",
+      "b": "Both hands on the buttons while the machine moves. Hands away from the die.",
+      "why": "The video doesn't show if the machine only runs when both buttons are pressed together. Ask your supervisor what the red button does."
+    },
+    {
+      "title": "Spanner hanging on the machine",
+      "a_label": "WATCH",
+      "a": "A spanner hangs on the machine body, close to the work area.",
+      "b_label": "RIGHT",
+      "b": "Put tools back on the rack or tool board after use. Don't leave tools on the machine.",
+      "why": "Machine vibration can make a tool fall on your foot or into the die and damage the machine."
+    },
+    {
+      "title": "Use a tool, not your fingers",
+      "a_label": "WATCH",
+      "a": "Every cycle, the hand goes into the die to place and remove a part.",
+      "b_label": "RIGHT",
+      "b": "If provided, use tongs or a magnetic tool. Ask your supervisor which tool to use.",
+      "why": "The more often hands go into the die, the higher the risk. Hand tools keep fingers away from the pressing parts."
+    }
+  ],
+  "end_points": [
+    "Hands out of the die before pressing the button",
+    "Know what every button does, especially the red one",
+    "Use tongs or a magnetic tool if available",
+    "Put spanners and tools back in their place",
+    "Wear gloves when handling parts"
+  ]
+}

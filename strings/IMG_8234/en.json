@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Washer packing area"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Arranging washers with gloves"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Wristwatch near the conveyor"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Reject bins under the conveyor"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Fan near the conveyor"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Wear PPE, take off your watch"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Hearing protection",
+      "a_label": "RIGHT",
+      "a": "An earplug is worn in the right ear.",
+      "b_label": "REMEMBER",
+      "b": "The left ear isn't visible in the video. Wear plugs in both ears and push them in properly.",
+      "why": "The noise level can't be measured from the video. If ear protection is required here, wear it all the time. Lost hearing doesn't come back."
+    },
+    {
+      "title": "Gloves for washers",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while arranging washers. Hands are protected from sharp edges.",
+      "b_label": "REMEMBER",
+      "b": "Change gloves that are torn or oily. Keep cloth gloves away from rotating parts.",
+      "why": "Metal washer edges can be sharp. Small finger cuts happen easily when you stack washers many times a day."
+    },
+    {
+      "title": "Wristwatch at work",
+      "a_label": "WRONG",
+      "a": "A wristwatch is worn while the hands work over the conveyor.",
+      "b_label": "RIGHT",
+      "b": "Take off watches, rings and bracelets before work. Keep them in your locker.",
+      "why": "The video doesn't show if the belt is moving. If it is, a watch or glove can catch on a roller and pull the hand in."
+    },
+    {
+      "title": "Keep rejects separate",
+      "a_label": "RIGHT",
+      "a": "Washers for replating go in a labelled bin. Good and reject parts don't get mixed.",
+      "b_label": "REMEMBER",
+      "b": "Don't fill bins to the top. Lift with bent knees and a straight back, or ask a coworker to help.",
+      "why": "A full bin of metal washers is heavy. Lifting it from under the conveyor while bending can hurt your back."
+    },
+    {
+      "title": "Fan beside the conveyor",
+      "a_label": "WATCH",
+      "a": "A standing fan is placed right next to the conveyor. It has a guard grille.",
+      "b_label": "RIGHT",
+      "b": "Don't put fingers or objects into the grille. Make sure the fan cable doesn't cross the walkway.",
+      "why": "The fan cable isn't visible in the video. A cable on the floor can trip people, and a broken grille can injure fingers."
+    }
+  ],
+  "end_points": [
+    "Wear earplugs in both ears",
+    "Wear gloves when handling washers",
+    "Take off watches and jewellery before work",
+    "Lift heavy bins with bent knees",
+    "Keep fingers and cables away from the fan"
+  ]
+}

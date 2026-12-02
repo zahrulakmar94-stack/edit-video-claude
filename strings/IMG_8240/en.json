@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Cable on the floor"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Watch and bracelet at work"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Sealing the box with tape"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Lifting the finished box"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Stacking boxes on the floor"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Lift and stack properly"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Cable on the floor",
+      "a_label": "WATCH",
+      "a": "A black cable runs across the floor near the workstation.",
+      "b_label": "RIGHT",
+      "b": "Move cables to the side or use a cable cover. Report any cable crossing the walkway.",
+      "why": "Cables on the floor trip people easily, especially when carrying a box and you can't see your feet."
+    },
+    {
+      "title": "Watch and bracelet",
+      "a_label": "WRONG",
+      "a": "A watch and bracelet are worn at work.",
+      "b_label": "RIGHT",
+      "b": "Take off watches, bracelets and rings before work. Keep them in your locker.",
+      "why": "Jewellery can catch on box edges, tape or machines and pull the hand."
+    },
+    {
+      "title": "Tape dispenser",
+      "a_label": "WATCH",
+      "a": "The tape dispenser has a serrated cutting blade at its end.",
+      "b_label": "RIGHT",
+      "b": "Hold it by the handle and keep fingers away from the blade. Put it down with the blade facing away from people.",
+      "why": "The dispenser blade is sharp. Fingers often get cut when the hand passes the blade while pulling and cutting tape."
+    },
+    {
+      "title": "Lifting the box",
+      "a_label": "RIGHT",
+      "a": "The box is held with both hands, close to the body.",
+      "b_label": "REMEMBER",
+      "b": "Bend your knees, keep your back straight. For heavy or big boxes, ask a coworker to help.",
+      "why": "The video doesn't show the box weight. Lifting while bending and twisting can hurt your back."
+    },
+    {
+      "title": "Stacking boxes on the floor",
+      "a_label": "WATCH",
+      "a": "The worker bends from the waist to stack boxes at floor level.",
+      "b_label": "RIGHT",
+      "b": "Bend your knees, or stack boxes on a pallet so you don't have to bend so low.",
+      "why": "Bending again and again with straight legs puts heavy strain on your lower back."
+    }
+  ],
+  "end_points": [
+    "Keep cables off floors and walkways",
+    "Take off watches, bracelets and rings",
+    "Keep fingers away from the tape cutter blade",
+    "Lift boxes close to your body, knees bent",
+    "Stack boxes on a pallet, not on the floor"
+  ]
+}

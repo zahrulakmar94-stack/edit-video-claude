@@ -23,7 +23,14 @@ COL = {"red": (229, 72, 77), "green": (48, 164, 108), "blue": (62, 99, 221), "am
 
 # Fonts per script. Latin uses Inter; other scripts are filled in when those languages are built.
 FONTS = {"latin": {w: FD + f"Inter-{w}.otf" for w in ("Regular", "Medium", "SemiBold", "Bold")}}
-SCRIPT = {}  # lang -> script key, e.g. {"bn": "bengali"}; default latin
+SCRIPT = {}  # lang -> script key for the Pillow path; default latin
+# Languages whose text is laid out by headless Chromium (scripts/render_text.js):
+# real shaping, font fallback for mixed Latin terms, and proper line breaking.
+HTML_LANGS = {"zh": ("zh-Hans", ["Noto Sans CJK SC"]), "bn": ("bn", ["Noto Sans Bengali"]),
+              "ne": ("ne", ["Noto Sans Devanagari"]), "hi": ("hi", ["Noto Sans Devanagari"]),
+              "my": ("my", ["Noto Sans Myanmar"])}
+# Burmese stacks tall glyphs: more line height and a smaller, lower title.
+HTML_TUNE = {"my": {"lh": 1.62, "title_size": 52, "title_dy": 8}}
 
 
 def tint(c, a=0.14):
@@ -103,12 +110,13 @@ def shadow(im, box, r=28, blur=26, off=12, alpha=60):
     im.alpha_composite(sh)
 
 
-def freeze_card(T, S, src_png, out_png, idx, total, fz, txt):
+def freeze_card(T, S, src_png, out_png, idx, total, fz, txt, overlay=None):
     src = Image.open(src_png).convert("RGB").resize((W, H), Image.LANCZOS)
     im = Image.new("RGBA", (W, H), BG + (255,)); d = ImageDraw.Draw(im)
-    d.text((90, 92), f"{idx:02d} / {total:02d}", font=T.F(26, "SemiBold"), fill=GRAY, anchor="lm")
-    tf, tl, _ = T.fit(d, txt["title"], 62, "Bold", 1060, 1, min_size=44)
-    d.text((90, 150), tl[0], font=tf, fill=INK, anchor="lm")
+    if not overlay:
+        d.text((90, 92), f"{idx:02d} / {total:02d}", font=T.F(26, "SemiBold"), fill=GRAY, anchor="lm")
+        tf, tl, _ = T.fit(d, txt["title"], 62, "Bold", 1060, 1, min_size=44)
+        d.text((90, 150), tl[0], font=tf, fill=INK, anchor="lm")
     fw, fh = 1060, 596; fx, fy = 90, 214; s = fw / W
     small = src.resize((fw, fh), Image.LANCZOS)
     box = fz.get("box")
@@ -125,6 +133,14 @@ def freeze_card(T, S, src_png, out_png, idx, total, fz, txt):
         x0 = max(fx + 4, fx + int(box[0] * s) - 6); y0 = max(fy + 4, fy + int(box[1] * s) - 6)
         x1 = min(fx + fw - 4, fx + int(box[2] * s) + 6); y1 = min(fy + fh - 4, fy + int(box[3] * s) + 6)
         d.rounded_rectangle((x0, y0, x1, y1), radius=16, outline=COL[fz["ring"]], width=7)
+    if overlay:
+        d.line((90, 858, 90, 1000), fill=COL["amber"], width=6)
+        for i in range(total):
+            cx = 1260 + i * 34; cy = 1000
+            d.ellipse((cx, cy, cx + 16, cy + 16), fill=INK if i + 1 == idx else LINE)
+        im.alpha_composite(Image.open(overlay).convert("RGBA"))
+        im.convert("RGB").save(out_png)
+        return
     # right column
     x = 1260; w = 570
     ac, asym = fz["a"]; bc, bsym = fz["b"]
@@ -203,12 +219,28 @@ def main(name, lang):
                                          "-of", "csv=p=0", vid]).decode())
     segs = plan["segments"]
     total = sum(1 for s in segs if s["freeze"])
+    html = lang in HTML_LANGS
+    if html:
+        hl, fonts = HTML_LANGS[lang]
+        fzs = [s["freeze"] for s in segs if s["freeze"]]
+        job = {"lang": hl, "fonts": fonts, "why_label": S["why_label"], **HTML_TUNE.get(lang, {}),
+               "cards": [{"file": f"{WD}/ov{k}.png", "idx": k, "total": total, "title": t["title"], "why": t["why"],
+                          "a": {"color": f["a"][0], "sym": f["a"][1], "label": t["a_label"], "body": t["a"]},
+                          "b": {"color": f["b"][0], "sym": f["b"][1], "label": t["b_label"], "body": t["b"]}}
+                         for k, (f, t) in enumerate(zip(fzs, S["freezes"]), 1)],
+               "banners": [{"file": f"{WD}/ban_{i}.png", "tag": p["tag"], "color": sg["pill"], "text": p["text"]}
+                           for i, (sg, p) in enumerate(zip(segs, S["pills"]))],
+               "end": {"file": f"{WD}/card_end.png", "label": S["end_label"], "title": S["end_title"],
+                       "items": [{"color": c, "text": t} for c, t in zip(plan["end_colors"], S["end_points"])]}}
+        json.dump(job, open(f"{WD}/job.json", "w"), ensure_ascii=False)
+        run(["node", f"{ROOT}/scripts/render_text.js", f"{WD}/job.json"])
     files = []; k = 0; XF = 0.45
     L = lambda t, p: ["-loop", "1", "-framerate", "30", "-t", str(t), "-i", p]
     for i, sg in enumerate(segs):
         s = sg["start"]; e = sg["end"] if sg["end"] is not None else dur
         p = S["pills"][i]
-        banner(T, f"{WD}/ban_{i}.png", p["tag"], COL[sg["pill"]], p["text"])
+        if not html:
+            banner(T, f"{WD}/ban_{i}.png", p["tag"], COL[sg["pill"]], p["text"])
         out = f"{WD}/p{i}.mp4"
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(s), "-t", str(e - s), "-i", vid, "-i", f"{WD}/ban_{i}.png",
              "-filter_complex", "[0:v]fps=30,scale=1920:1080,format=yuva420p[a];[a][1:v]overlay=0:0,format=yuv420p[v]",
@@ -220,7 +252,7 @@ def main(name, lang):
             fr = f"{WD}/f{k}.png"
             run(["ffmpeg", "-v", "error", "-y", "-ss", str(e), "-i", vid, "-frames:v", "1", "-vf", "scale=1920:1080", fr])
             card = f"{WD}/card{k}.png"
-            freeze_card(T, S, fr, card, k, total, fz, S["freezes"][k - 1])
+            freeze_card(T, S, fr, card, k, total, fz, S["freezes"][k - 1], f"{WD}/ov{k}.png" if html else None)
             fo = f"{WD}/z{k}.mp4"; d = fz["dur"]
             run(["ffmpeg", "-v", "error", "-y"] + L(XF, fr) + L(d, card) + L(XF, fr) +
                 ["-f", "lavfi", "-t", str(d), "-i", "anullsrc=r=48000:cl=stereo",
@@ -230,7 +262,8 @@ def main(name, lang):
                  f"[x][c]xfade=transition=fade:duration={XF}:offset={d - XF}[v]",
                  "-map", "[v]", "-map", "3:a", "-t", str(d)] + enc() + [fo])
             files.append(fo)
-    endcard(T, S, plan, f"{WD}/card_end.png")
+    if not html:
+        endcard(T, S, plan, f"{WD}/card_end.png")
     fo = f"{WD}/z_end.mp4"
     run(["ffmpeg", "-v", "error", "-y"] + L(6, f"{WD}/card_end.png") +
         ["-f", "lavfi", "-t", "6", "-i", "anullsrc=r=48000:cl=stereo", "-map", "0:v", "-map", "1:a", "-t", "6"] + enc() + [fo])

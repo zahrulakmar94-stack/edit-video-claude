@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "SAFE",
+      "text": "Earplugs worn"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Hand on the die"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Material on the lower die"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Pressing the green button"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Upper die comes down"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "One piece, hands out"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Earplugs and earrings",
+      "a_label": "RIGHT",
+      "a": "Earplugs are worn.",
+      "b_label": "WRONG",
+      "b": "There are earrings in the ear. Take off jewellery before working at the machine.",
+      "why": "Jewellery can catch on machines or tools. Earplugs protect your hearing from the press noise."
+    },
+    {
+      "title": "Hand on top of the die",
+      "a_label": "DANGER",
+      "a": "A hand rests flat on the lower die, right under the upper die.",
+      "b_label": "RIGHT",
+      "b": "Put your hand in only when the machine has fully stopped. Take it out before pressing the button.",
+      "why": "The video doesn't show if the machine is blocked from moving. A press die can crush fingers in a split second."
+    },
+    {
+      "title": "Double material",
+      "a_label": "DANGER",
+      "a": "Two pieces of material stuck together go into the die at once.",
+      "b_label": "RIGHT",
+      "b": "Check every time: only one piece on the die. Separate any pieces stuck together before placing.",
+      "why": "Double thickness can crack the die or the part and send pieces flying. This video doesn't show double material, but check every cycle."
+    },
+    {
+      "title": "Green and red buttons",
+      "a_label": "KNOW",
+      "a": "A hand presses the green button. The red button is below it.",
+      "b_label": "RIGHT",
+      "b": "Know which button stops the machine. Your other hand must also be away from the die.",
+      "why": "The video doesn't show if the machine needs two hands to run. Ask your supervisor what each button does."
+    },
+    {
+      "title": "Upper die comes down",
+      "a_label": "DANGER",
+      "a": "The upper die comes down and presses the material on the lower die.",
+      "b_label": "RIGHT",
+      "b": "Make sure both hands are out and away from the die before pressing the button.",
+      "why": "One press stroke happens in a split second. A hand still underneath can't be pulled out in time."
+    }
+  ],
+  "end_points": [
+    "Make sure there's only one piece of material each time",
+    "Hands out of the die before pressing the button",
+    "Know what the green and red buttons do",
+    "Take off earrings and jewellery",
+    "Wear earplugs at all times"
+  ]
+}

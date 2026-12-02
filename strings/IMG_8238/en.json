@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Arranging washers into trays"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Gloves worn"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Heavy washer bin"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Trays stacked high"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Keep tidy, lift properly"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Glasses",
+      "a_label": "RIGHT",
+      "a": "This worker wears glasses while working.",
+      "b_label": "REMEMBER",
+      "b": "The video can't show if these are safety glasses or normal ones. Ask your supervisor which type is required.",
+      "why": "Normal glasses aren't made to stop flying bits. If eye protection is required here, wear safety glasses."
+    },
+    {
+      "title": "Gloves and bracelet",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while handling washers.",
+      "b_label": "WRONG",
+      "b": "There is a bracelet on the wrist. Take off jewellery before starting work.",
+      "why": "A bracelet can catch on a bin or machine and pull the hand. Metal washer edges can also be sharp."
+    },
+    {
+      "title": "Heavy washer bin",
+      "a_label": "REMEMBER",
+      "a": "An orange bin full of metal washers. Bins like this are heavy.",
+      "b_label": "RIGHT",
+      "b": "Lift close to your body, knees bent, back straight. If it's heavy, ask a coworker to help.",
+      "why": "The video doesn't show the bin's weight. Lifting a heavy bin while bending or twisting can hurt your back."
+    },
+    {
+      "title": "Trays stacked high",
+      "a_label": "WATCH",
+      "a": "Trays full of washers are stacked high at the edge of the table.",
+      "b_label": "RIGHT",
+      "b": "Don't stack too high, and keep stacks away from the table edge. Make sure they're straight and stable.",
+      "why": "A leaning stack or one hanging over the edge can fall on your feet. Metal washers are heavy when they all drop."
+    }
+  ],
+  "end_points": [
+    "Wear safety glasses if required",
+    "Take off bracelets and jewellery",
+    "Wear gloves when handling washers",
+    "Lift heavy bins with bent knees",
+    "Don't stack trays too high"
+  ]
+}

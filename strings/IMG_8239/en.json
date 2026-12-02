@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Packing parts into boxes"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Watch and bracelet at work"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Gloves worn"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Reaching deep into the box"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Keep the work table tidy"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Watch and bracelet",
+      "a_label": "WRONG",
+      "a": "A watch and bracelet are worn while packing parts.",
+      "b_label": "RIGHT",
+      "b": "Take off watches, bracelets and rings before work. Keep them in your locker.",
+      "why": "Jewellery can catch on box edges, tape or machines and pull the hand."
+    },
+    {
+      "title": "Gloves for sharp parts",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while handling metal parts.",
+      "b_label": "REMEMBER",
+      "b": "The edges of these parts look thin. Make sure gloves aren't torn and are right for sharp edges.",
+      "why": "Thin metal edges cut hands easily, especially when you handle many parts every day."
+    },
+    {
+      "title": "Reaching into the box",
+      "a_label": "WATCH",
+      "a": "Hands go deep into a tall box while the body leans forward.",
+      "b_label": "RIGHT",
+      "b": "Put the box at a comfortable height. Tilt it or raise it on a stand so you don't have to bend.",
+      "why": "Bending and reaching over and over through the shift tires your shoulders and back fast."
+    },
+    {
+      "title": "Parts piled at the table edge",
+      "a_label": "WATCH",
+      "a": "Metal parts are piled near the edge of the table.",
+      "b_label": "RIGHT",
+      "b": "Keep parts in a bin or in the middle of the table. Pick up any that fall straight away.",
+      "why": "Falling metal parts can hurt your feet. Parts on the floor can also make people slip or trip."
+    }
+  ],
+  "end_points": [
+    "Take off watches, bracelets and rings",
+    "Wear gloves when handling metal parts",
+    "Put boxes at a comfortable height",
+    "Don't let parts pile up at the table edge",
+    "Pick up parts that fall on the floor"
+  ]
+}

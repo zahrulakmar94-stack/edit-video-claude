@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "DANGER",
+      "text": "Hand into the die"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands on the buttons"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Bracelet near the machine"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Hand into the die again"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands out before pressing"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Hand goes into the die",
+      "a_label": "DANGER",
+      "a": "A hand goes into the die area to place or remove a part.",
+      "b_label": "RIGHT",
+      "b": "Put your hand in only when the machine has fully stopped. Take it out before pressing the button.",
+      "why": "The video doesn't show if the machine is blocked from moving. A press die can crush fingers in a split second."
+    },
+    {
+      "title": "Hands on the buttons",
+      "a_label": "KNOW",
+      "a": "A control box with two buttons in front of the worker. Both hands are on it.",
+      "b_label": "RIGHT",
+      "b": "Both hands on the buttons while the machine moves. Hands away from the die.",
+      "why": "The video doesn't show if the machine only runs when both buttons are pressed together. Ask your supervisor what each button does."
+    },
+    {
+      "title": "Gloves and bracelet",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while placing parts.",
+      "b_label": "WRONG",
+      "b": "There is a string bracelet on the wrist. Take off jewellery before working at the machine.",
+      "why": "A bracelet or string can catch on the die or moving parts and pull the hand in."
+    },
+    {
+      "title": "Use a tool, not your fingers",
+      "a_label": "WATCH",
+      "a": "Every cycle, the hand goes into the die to place and remove a part.",
+      "b_label": "RIGHT",
+      "b": "If provided, use tongs or a magnetic tool. Ask your supervisor which tool to use.",
+      "why": "The more often hands go into the die, the higher the risk. Hand tools keep fingers away from the pressing parts."
+    }
+  ],
+  "end_points": [
+    "Hands out of the die before pressing the button",
+    "Know what every button on the control box does",
+    "Take off bracelets and jewellery",
+    "Use tongs or a magnetic tool if available",
+    "Wear gloves when handling parts"
+  ]
+}

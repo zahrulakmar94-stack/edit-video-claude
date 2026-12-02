@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "SAFE",
+      "text": "Earplugs worn"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Gloves and bracelet"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Working at floor level"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Next to the yellow line"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Work at waist height"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Hearing protection",
+      "a_label": "RIGHT",
+      "a": "An earplug is worn in the ear we can see in the video.",
+      "b_label": "REMEMBER",
+      "b": "The other ear isn't visible. Make sure both ears are protected.",
+      "why": "The noise level can't be measured from the video. If ear protection is required here, wear it all the time."
+    },
+    {
+      "title": "Gloves and bracelet",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while packing parts into the box.",
+      "b_label": "WRONG",
+      "b": "There is a bracelet on the wrist. Take off jewellery before starting work.",
+      "why": "Jewellery can catch on machines, boxes or trolleys. Metal part edges can also be sharp."
+    },
+    {
+      "title": "Working at floor level",
+      "a_label": "WATCH",
+      "a": "The worker sits low on the floor and bends over a box placed down low.",
+      "b_label": "RIGHT",
+      "b": "Put the box on a table or trolley at waist height. If you need to sit, use a stool.",
+      "why": "Squatting or bending for a long time strains knees and back. Getting up from a low position can also make you lose balance."
+    },
+    {
+      "title": "Yellow line on the floor",
+      "a_label": "WATCH",
+      "a": "The worker sits right beside the yellow line on the floor.",
+      "b_label": "RIGHT",
+      "b": "Work outside the walkway. Don't let feet, boxes or items cross the yellow line.",
+      "why": "Yellow lines usually mark walkways for people and trolleys. Someone sitting low is hard to see and easy to hit."
+    }
+  ],
+  "end_points": [
+    "Wear earplugs in both ears",
+    "Take off bracelets and jewellery",
+    "Wear gloves when handling parts",
+    "Work at waist height, avoid long squatting",
+    "Don't sit or put things in the walkway"
+  ]
+}

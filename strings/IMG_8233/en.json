@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Taking parts from a big bag"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Rotating feed plate"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Checking parts with gloves on"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Reject and replating bins"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Gloves, posture, distance from machine"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Taking parts from a big bag",
+      "a_label": "WATCH",
+      "a": "Two workers bend over and reach deep into a big bag of parts.",
+      "b_label": "RIGHT",
+      "b": "Put the bag or bin close to your body, at waist height. Take a few parts at a time.",
+      "why": "Bending and twisting again and again tires your back and shoulders fast. Over time it can turn into long-term pain."
+    },
+    {
+      "title": "Rotating feed plate",
+      "a_label": "WATCH",
+      "a": "A rotating plate with a guide blade above it. There is a narrow gap between them.",
+      "b_label": "RIGHT",
+      "b": "Never put your hand on the plate while the machine runs. If a part jams, stop the machine first.",
+      "why": "The video doesn't show if the plate is turning. The gap between plate and blade can pinch fingers or pull in a glove."
+    },
+    {
+      "title": "Gloves while checking",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while checking and arranging parts on the conveyor.",
+      "b_label": "REMEMBER",
+      "b": "Change gloves that are torn or oily. Don't wear them near rotating parts.",
+      "why": "Hands touch hundreds of parts every shift. Gloves cut down small cuts and scratches on fingers."
+    },
+    {
+      "title": "Keep rejects separate",
+      "a_label": "RIGHT",
+      "a": "There are bins labelled REJECT and REPLATING. Bad parts don't get mixed with good ones.",
+      "b_label": "REMEMBER",
+      "b": "Don't fill bins to the top. Lift with bent knees and a straight back.",
+      "why": "A full bin of metal parts is heavy. Lifting it from low down while bending can hurt your back."
+    }
+  ],
+  "end_points": [
+    "Take parts close to your body, don't overreach",
+    "Stop the machine first if a part jams on the plate",
+    "Wear gloves when handling parts",
+    "Put rejects in the labelled bin",
+    "Lift heavy bins with bent knees"
+  ]
+}

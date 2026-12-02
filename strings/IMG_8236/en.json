@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "SAFE",
+      "text": "Packing washers with PPE on"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Sharp tools on the table"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Arranging washers on the table"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Washer bin at the table edge"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Keep the table tidy, lift properly"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Ears and hands protected",
+      "a_label": "RIGHT",
+      "a": "This worker wears earplugs and gloves while packing washers.",
+      "b_label": "REMEMBER",
+      "b": "Wear plugs in both ears. Change gloves that are torn.",
+      "why": "Daily noise damages hearing little by little. Washer edges can also cut fingers."
+    },
+    {
+      "title": "Knife and tape dispenser",
+      "a_label": "WATCH",
+      "a": "A tape dispenser and what looks like a cutter knife are placed at the edge of the work table.",
+      "b_label": "RIGHT",
+      "b": "Close the blade after use. Keep sharp tools in one place, away from the packing area.",
+      "why": "An open blade and the tape cutter easily cut hands that move fast across the table."
+    },
+    {
+      "title": "Washers scattered on the table",
+      "a_label": "WATCH",
+      "a": "Many washers are scattered on the table, some near the edge.",
+      "b_label": "RIGHT",
+      "b": "Arrange washers in a tray or bin. Pick up any that fall on the floor straight away.",
+      "why": "Washers on the floor can make people slip. Scattered washers also get mixed up easily."
+    },
+    {
+      "title": "Heavy washer bin",
+      "a_label": "REMEMBER",
+      "a": "An orange bin full of metal washers. Bins like this are heavy.",
+      "b_label": "RIGHT",
+      "b": "Lift close to your body, knees bent, back straight. If it's heavy, ask a coworker to help.",
+      "why": "The video doesn't show the bin's weight. Lifting a heavy bin while bending or twisting can hurt your back."
+    }
+  ],
+  "end_points": [
+    "Wear earplugs and gloves",
+    "Close blades and put sharp tools away",
+    "Pick up washers that fall on the floor",
+    "Arrange washers in a tray or bin",
+    "Lift heavy bins with bent knees"
+  ]
+}

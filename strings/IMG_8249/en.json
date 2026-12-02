@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "SAFE",
+      "text": "Earmuffs worn"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Hand under the punch"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Material bin close to the body"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Pressing the green button"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands out before pressing"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Earmuffs",
+      "a_label": "RIGHT",
+      "a": "Earmuffs are worn, covering both ears.",
+      "b_label": "REMEMBER",
+      "b": "Make sure the cushions sit tight on your head. Don't tuck hair or a cap under them.",
+      "why": "Press noise is loud and repeats all day. Lost hearing doesn't come back."
+    },
+    {
+      "title": "Hand under the punch",
+      "a_label": "DANGER",
+      "a": "A hand places material on the lower die, right under the punch.",
+      "b_label": "RIGHT",
+      "b": "Place the material, take your hand out, then press the button. Use tongs if provided.",
+      "why": "The video doesn't show if the machine is blocked from moving. The punch comes down hard and can crush fingers."
+    },
+    {
+      "title": "Material bin near the machine",
+      "a_label": "RIGHT",
+      "a": "The material bin sits near the machine, easy to reach without bending.",
+      "b_label": "REMEMBER",
+      "b": "Don't overfill it. Lift a heavy bin with both hands and bent knees.",
+      "why": "A bin that's far away or low makes workers bend and twist hundreds of times a shift."
+    },
+    {
+      "title": "Control buttons",
+      "a_label": "KNOW",
+      "a": "A hand is on the green button beside the material bin.",
+      "b_label": "RIGHT",
+      "b": "Make sure your other hand is also out of the die before the machine moves.",
+      "why": "The video doesn't show if the machine needs two hands to run. Ask your supervisor what each button does."
+    }
+  ],
+  "end_points": [
+    "Wear earmuffs at all times",
+    "Hands out of the die before pressing the button",
+    "Keep the material bin close, at waist height",
+    "Know what every button does",
+    "Use tongs if provided"
+  ]
+}

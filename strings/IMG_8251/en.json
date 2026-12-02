@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Big fan near the walkway"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Earplugs worn"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Taking parts from a drum"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Metal parts without gloves"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Wear gloves"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Fan beside the walkway",
+      "a_label": "WATCH",
+      "a": "A big standing fan is next to the parts drum and where workers walk.",
+      "b_label": "RIGHT",
+      "b": "Make sure the fan grille is complete and not damaged. Don't put fingers or objects into it.",
+      "why": "A broken grille can injure fingers. The fan cable isn't visible in the video, so make sure it doesn't cross the walkway."
+    },
+    {
+      "title": "Hearing protection",
+      "a_label": "RIGHT",
+      "a": "An earplug is worn in the ear we can see in the video.",
+      "b_label": "REMEMBER",
+      "b": "The other ear isn't visible. Make sure both ears are protected.",
+      "why": "The noise level can't be measured from the video. If ear protection is required here, wear it all the time."
+    },
+    {
+      "title": "Hand into the drum",
+      "a_label": "WATCH",
+      "a": "The worker bends and puts a bare hand into a drum of metal parts.",
+      "b_label": "RIGHT",
+      "b": "Wear gloves. Put the drum at a height you can reach without bending.",
+      "why": "Metal part edges can be sharp. Bending into a low drum over and over tires your back fast."
+    },
+    {
+      "title": "No gloves",
+      "a_label": "WRONG",
+      "a": "Metal parts are put into the tube with bare hands.",
+      "b_label": "RIGHT",
+      "b": "Wear gloves every time you handle metal parts.",
+      "why": "Metal parts can have sharp edges or burrs. Bare hands get cut easily when you handle many parts a day."
+    }
+  ],
+  "end_points": [
+    "Wear gloves when handling metal parts",
+    "Wear earplugs in both ears",
+    "Put the parts drum at an easy-to-reach height",
+    "Keep fingers away from the fan grille",
+    "Make sure cables don't cross the walkway"
+  ]
+}

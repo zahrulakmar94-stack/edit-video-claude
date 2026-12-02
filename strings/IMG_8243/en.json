@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Taking material from the bag"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Control button box"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Hand in the die area"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Upper die comes down"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands out before pressing"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Raw material in a bag",
+      "a_label": "RIGHT",
+      "a": "Gloves are worn while taking metal blanks from the bag.",
+      "b_label": "REMEMBER",
+      "b": "Don't let blanks or plastic fall on the floor. Pick them up straight away if they do.",
+      "why": "Metal blanks on the floor can make people slip. Plastic on the floor is slippery and can catch your foot."
+    },
+    {
+      "title": "Machine control buttons",
+      "a_label": "KNOW",
+      "a": "The control box has a red button on top and a green button on the side.",
+      "b_label": "RIGHT",
+      "b": "Know which button stops the machine before you start. Ask your supervisor if you're not sure.",
+      "why": "The video doesn't show what each button does. In an emergency there's no time to look for it."
+    },
+    {
+      "title": "Hand in the die area",
+      "a_label": "DANGER",
+      "a": "A gloved hand reaches under the upper die to place a blank.",
+      "b_label": "RIGHT",
+      "b": "Put your hand in only when the machine has fully stopped. Take it out before pressing the button.",
+      "why": "The video doesn't show if the machine is blocked from moving. A press die can crush fingers in a split second."
+    },
+    {
+      "title": "Upper die comes down",
+      "a_label": "DANGER",
+      "a": "The upper die comes down and presses the material on the lower die.",
+      "b_label": "RIGHT",
+      "b": "Make sure both hands are out and away from the die before pressing the button.",
+      "why": "One press stroke happens in a split second. A hand still underneath can't be pulled out in time."
+    }
+  ],
+  "end_points": [
+    "Hands out of the die before pressing the button",
+    "Know the stop button on the control box",
+    "Use tongs if they are provided",
+    "Wear gloves when handling blanks",
+    "Pick up blanks that fall on the floor"
+  ]
+}
