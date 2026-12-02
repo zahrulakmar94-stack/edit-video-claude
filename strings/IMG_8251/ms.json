@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Kipas besar dekat laluan"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Penyumbat telinga dipakai"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Ambil part dari tong"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Part logam tanpa sarung tangan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Pakai sarung tangan"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Kipas di tepi laluan",
+      "a_label": "PERHATI",
+      "a": "Kipas besar berdiri dekat tong part dan tempat pekerja lalu.",
+      "b_label": "BETUL",
+      "b": "Pastikan gril kipas lengkap dan tak rosak. Jangan masukkan jari atau barang ke dalam gril.",
+      "why": "Gril yang rosak boleh cederakan jari. Wayar kipas tak nampak dalam video, pastikan ia tak melintang di laluan."
+    },
+    {
+      "title": "Pelindung telinga",
+      "a_label": "BETUL",
+      "a": "Penyumbat telinga dipakai di telinga yang nampak dalam video.",
+      "b_label": "INGAT",
+      "b": "Telinga sebelah lagi tak nampak. Pastikan kedua-dua belah dipakai.",
+      "why": "Tahap bunyi di sini tak dapat diukur dari video. Kalau kawasan ini wajib pelindung telinga, pakai sepanjang masa."
+    },
+    {
+      "title": "Tangan ke dalam tong",
+      "a_label": "PERHATI",
+      "a": "Pekerja tunduk dan masukkan tangan kosong ke dalam tong part logam.",
+      "b_label": "BETUL",
+      "b": "Pakai sarung tangan. Letak tong pada paras yang senang dicapai tanpa tunduk.",
+      "why": "Tepi part logam boleh tajam. Tunduk ke tong rendah berulang kali buat belakang cepat penat."
+    },
+    {
+      "title": "Tanpa sarung tangan",
+      "a_label": "SALAH",
+      "a": "Part logam dimasukkan ke dalam tiub dengan tangan kosong.",
+      "b_label": "BETUL",
+      "b": "Pakai sarung tangan setiap kali pegang part logam.",
+      "why": "Part logam boleh ada tepi tajam atau burr. Tangan kosong mudah luka bila pegang banyak part sehari."
+    }
+  ],
+  "end_points": [
+    "Pakai sarung tangan bila pegang part logam",
+    "Pakai penyumbat telinga di kedua-dua belah",
+    "Letak tong part pada paras yang senang dicapai",
+    "Jauhkan jari dari gril kipas",
+    "Pastikan wayar tak melintang di laluan"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Ambil part dari beg besar"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Piring suapan berputar"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Periksa part pakai sarung tangan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Bakul reject dan replating"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Sarung tangan, postur, jarak dari mesin"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Ambil part dari beg besar",
+      "a_label": "PERHATI",
+      "a": "Dua pekerja membongkok dan hulur tangan jauh ke dalam beg part yang besar.",
+      "b_label": "BETUL",
+      "b": "Letak beg atau bekas dekat badan, pada paras pinggang. Ambil sedikit demi sedikit.",
+      "why": "Membongkok dan memusing badan berulang kali buat belakang dan bahu cepat penat. Lama-lama boleh jadi sakit berpanjangan."
+    },
+    {
+      "title": "Piring suapan berputar",
+      "a_label": "PERHATI",
+      "a": "Piring berputar dengan bilah pemandu di atasnya. Ada celah sempit di antara keduanya.",
+      "b_label": "BETUL",
+      "b": "Jangan masukkan tangan ke piring semasa mesin hidup. Kalau part tersekat, henti mesin dulu.",
+      "why": "Video tak tunjuk sama ada piring sedang berputar. Celah antara piring dan bilah boleh sepit jari atau tarik sarung tangan."
+    },
+    {
+      "title": "Sarung tangan semasa periksa",
+      "a_label": "BETUL",
+      "a": "Sarung tangan dipakai semasa periksa dan susun part di atas conveyor.",
+      "b_label": "INGAT",
+      "b": "Tukar sarung tangan yang koyak atau berminyak. Jangan pakai dekat bahagian yang berputar.",
+      "why": "Tangan pegang beratus part setiap syif. Sarung tangan kurangkan luka kecil dan calar pada jari."
+    },
+    {
+      "title": "Asingkan barang reject",
+      "a_label": "BETUL",
+      "a": "Ada bakul berlabel REJECT dan REPLATING. Part rosak tak bercampur dengan part baik.",
+      "b_label": "INGAT",
+      "b": "Jangan isi bakul sampai penuh. Angkat dengan lutut bengkok dan belakang lurus.",
+      "why": "Bakul penuh part logam memang berat. Angkat dari paras rendah sambil membongkok boleh cederakan belakang."
+    }
+  ],
+  "end_points": [
+    "Ambil part dekat badan, jangan hulur terlalu jauh",
+    "Henti mesin dulu kalau part tersekat di piring",
+    "Pakai sarung tangan bila pegang part",
+    "Asingkan reject dalam bakul berlabel",
+    "Angkat bakul berat dengan lutut bengkok"
+  ]
+}

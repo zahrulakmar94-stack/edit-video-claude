@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "BAHAYA",
+      "text": "Tangan ke acuan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan di butang"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Spanar di mesin"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Tangan ke acuan lagi"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan keluar sebelum tekan"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Tangan masuk ke acuan",
+      "a_label": "BAHAYA",
+      "a": "Tangan masuk ke kawasan acuan untuk letak atau ambil part.",
+      "b_label": "BETUL",
+      "b": "Tangan masuk hanya bila mesin berhenti sepenuhnya. Keluarkan tangan sebelum tekan butang.",
+      "why": "Video tak tunjuk sama ada mesin dihalang daripada bergerak. Acuan tekan boleh hancurkan jari dalam sekelip mata."
+    },
+    {
+      "title": "Dua tangan di butang",
+      "a_label": "KENAL",
+      "a": "Kotak kawalan ada dua butang hijau di hujung dan satu butang merah di tengah.",
+      "b_label": "BETUL",
+      "b": "Kedua-dua tangan di butang semasa mesin bergerak. Tangan jauh dari acuan.",
+      "why": "Video tak tunjuk sama ada mesin hanya jalan bila dua butang ditekan serentak. Tanya penyelia fungsi butang merah."
+    },
+    {
+      "title": "Spanar tergantung di mesin",
+      "a_label": "PERHATI",
+      "a": "Spanar tergantung pada badan mesin, dekat tempat kerja.",
+      "b_label": "BETUL",
+      "b": "Simpan alat di rak atau papan alat selepas guna. Jangan tinggal alat atas mesin.",
+      "why": "Gegaran mesin boleh buat alat jatuh ke kaki atau ke dalam acuan dan rosakkan mesin."
+    },
+    {
+      "title": "Guna alat, bukan jari",
+      "a_label": "PERHATI",
+      "a": "Setiap kitaran, tangan masuk ke acuan untuk letak dan ambil part.",
+      "b_label": "BETUL",
+      "b": "Kalau disediakan, guna penyepit atau alat magnet. Tanya penyelia alat yang sesuai.",
+      "why": "Lagi kerap tangan masuk ke acuan, lagi tinggi risiko. Alat tangan jauhkan jari dari bahagian yang menekan."
+    }
+  ],
+  "end_points": [
+    "Tangan keluar dari acuan sebelum tekan butang",
+    "Kenal fungsi setiap butang, terutama butang merah",
+    "Guna penyepit atau alat magnet kalau ada",
+    "Simpan spanar dan alat di tempatnya",
+    "Pakai sarung tangan bila pegang part"
+  ]
+}

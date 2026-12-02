@@ -1,0 +1,133 @@
+{
+ "video": "IMG_8240.MOV",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     0,
+     440,
+     600,
+     860
+    ],
+    "ring": "amber",
+    "dur": 5.5,
+    "a": [
+     "amber",
+     "bang"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 2.0,
+   "end": 6.0,
+   "pill": "red",
+   "freeze": {
+    "box": [
+     440,
+     700,
+     1160,
+     880
+    ],
+    "ring": "red",
+    "dur": 5.5,
+    "a": [
+     "red",
+     "cross"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 6.0,
+   "end": 11.0,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     780,
+     640,
+     1140,
+     1040
+    ],
+    "ring": "amber",
+    "dur": 5.5,
+    "a": [
+     "amber",
+     "bang"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 11.0,
+   "end": 15.0,
+   "pill": "blue",
+   "freeze": {
+    "box": [
+     500,
+     560,
+     1240,
+     1080
+    ],
+    "ring": "green",
+    "dur": 5.5,
+    "a": [
+     "green",
+     "check"
+    ],
+    "b": [
+     "blue",
+     null
+    ]
+   }
+  },
+  {
+   "start": 15.0,
+   "end": 18.5,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     380,
+     0,
+     1500,
+     1080
+    ],
+    "ring": "amber",
+    "dur": 5.5,
+    "a": [
+     "amber",
+     "bang"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 18.5,
+   "end": null,
+   "pill": "blue",
+   "freeze": null
+  }
+ ],
+ "end_colors": [
+  "amber",
+  "red",
+  "amber",
+  "green",
+  "amber"
+ ]
+}

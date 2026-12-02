@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Susun washer ke dalam dulang"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Sarung tangan dipakai"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Bakul washer yang berat"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Dulang bertindan tinggi"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Kemas, angkat dengan betul"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Cermin mata",
+      "a_label": "BETUL",
+      "a": "Pekerja ini pakai cermin mata semasa kerja.",
+      "b_label": "INGAT",
+      "b": "Video tak dapat tunjuk sama ada ini cermin mata keselamatan atau biasa. Tanya penyelia jenis yang wajib.",
+      "why": "Cermin mata biasa tak direka untuk tahan serpihan. Kalau kawasan ini wajib pelindung mata, pakai jenis keselamatan."
+    },
+    {
+      "title": "Sarung tangan dan gelang",
+      "a_label": "BETUL",
+      "a": "Sarung tangan dipakai semasa pegang washer.",
+      "b_label": "SALAH",
+      "b": "Ada gelang di pergelangan tangan. Tanggalkan barang kemas sebelum mula kerja.",
+      "why": "Gelang boleh tersangkut pada bakul atau mesin dan tarik tangan. Tepi washer logam juga boleh tajam."
+    },
+    {
+      "title": "Bakul washer yang berat",
+      "a_label": "INGAT",
+      "a": "Bakul oren penuh dengan washer logam. Bakul macam ini berat.",
+      "b_label": "BETUL",
+      "b": "Angkat rapat ke badan, lutut bengkok, belakang lurus. Kalau berat, minta kawan tolong.",
+      "why": "Video tak tunjuk berat bakul. Angkat bakul berat sambil membongkok atau memusing badan boleh cederakan belakang."
+    },
+    {
+      "title": "Dulang bertindan tinggi",
+      "a_label": "PERHATI",
+      "a": "Dulang penuh washer disusun bertindan tinggi di tepi meja.",
+      "b_label": "BETUL",
+      "b": "Jangan susun terlalu tinggi, dan jauhkan dari tepi meja. Pastikan tindanan lurus dan stabil.",
+      "why": "Tindanan yang senget atau terkeluar dari tepi meja boleh jatuh dan hempap kaki. Washer logam berat bila jatuh serentak."
+    }
+  ],
+  "end_points": [
+    "Pakai cermin mata keselamatan kalau diwajibkan",
+    "Tanggalkan gelang dan barang kemas",
+    "Pakai sarung tangan bila pegang washer",
+    "Angkat bakul berat dengan lutut bengkok",
+    "Jangan tindan dulang terlalu tinggi"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "video": "IMG_8249.MOV",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.0,
+   "pill": "green",
+   "freeze": {
+    "box": [
+     1100,
+     60,
+     1300,
+     360
+    ],
+    "ring": "green",
+    "dur": 5.5,
+    "a": [
+     "green",
+     "check"
+    ],
+    "b": [
+     "blue",
+     null
+    ]
+   }
+  },
+  {
+   "start": 1.0,
+   "end": 2.0,
+   "pill": "red",
+   "freeze": {
+    "box": [
+     540,
+     180,
+     820,
+     720
+    ],
+    "ring": "red",
+    "dur": 6,
+    "a": [
+     "red",
+     "cross"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 2.0,
+   "end": 10.0,
+   "pill": "green",
+   "freeze": {
+    "box": [
+     180,
+     780,
+     980,
+     1080
+    ],
+    "ring": "green",
+    "dur": 5.5,
+    "a": [
+     "green",
+     "check"
+    ],
+    "b": [
+     "blue",
+     null
+    ]
+   }
+  },
+  {
+   "start": 10.0,
+   "end": 13.0,
+   "pill": "blue",
+   "freeze": {
+    "box": [
+     880,
+     800,
+     1200,
+     1080
+    ],
+    "ring": "blue",
+    "dur": 5.5,
+    "a": [
+     "blue",
+     null
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 13.0,
+   "end": null,
+   "pill": "blue",
+   "freeze": null
+  }
+ ],
+ "end_colors": [
+  "green",
+  "red",
+  "green",
+  "blue",
+  "green"
+ ]
+}

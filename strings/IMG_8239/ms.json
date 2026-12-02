@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Bungkus part ke dalam kotak"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Jam dan gelang semasa kerja"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Sarung tangan dipakai"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Tangan jauh ke dalam kotak"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Kemas meja kerja"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Jam dan gelang",
+      "a_label": "SALAH",
+      "a": "Jam tangan dan gelang dipakai semasa bungkus part.",
+      "b_label": "BETUL",
+      "b": "Tanggalkan jam, gelang dan cincin sebelum mula kerja. Simpan di loker.",
+      "why": "Barang kemas boleh tersangkut pada tepi kotak, pita atau mesin dan tarik tangan."
+    },
+    {
+      "title": "Sarung tangan untuk part tajam",
+      "a_label": "BETUL",
+      "a": "Sarung tangan dipakai semasa pegang part logam.",
+      "b_label": "INGAT",
+      "b": "Tepi part ini nampak nipis. Pastikan sarung tangan tak koyak dan sesuai untuk tepi tajam.",
+      "why": "Tepi logam yang nipis boleh luka tangan dengan mudah, terutama bila pegang banyak part setiap hari."
+    },
+    {
+      "title": "Hulur tangan ke dalam kotak",
+      "a_label": "PERHATI",
+      "a": "Tangan masuk jauh ke dalam kotak yang dalam sambil badan condong ke depan.",
+      "b_label": "BETUL",
+      "b": "Letak kotak pada paras yang selesa. Condongkan kotak atau naikkan alas supaya tak perlu tunduk.",
+      "why": "Tunduk dan hulur tangan berulang kali sepanjang syif buat bahu dan belakang cepat penat."
+    },
+    {
+      "title": "Part bertimbun di tepi meja",
+      "a_label": "PERHATI",
+      "a": "Part logam bertimbun dekat tepi meja.",
+      "b_label": "BETUL",
+      "b": "Letak part dalam bekas atau di tengah meja. Kutip terus kalau ada yang jatuh.",
+      "why": "Part logam yang jatuh boleh cederakan kaki. Part di lantai pula boleh buat orang tergelincir atau tersadung."
+    }
+  ],
+  "end_points": [
+    "Tanggalkan jam, gelang dan cincin",
+    "Pakai sarung tangan bila pegang part logam",
+    "Letak kotak pada paras yang selesa",
+    "Jangan biar part bertimbun di tepi meja",
+    "Kutip part yang jatuh ke lantai"
+  ]
+}

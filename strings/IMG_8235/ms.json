@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "SELAMAT",
+      "text": "Penyumbat telinga dipakai"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Sarung tangan dan gelang"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Kerja di paras lantai"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Dekat garisan kuning"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Kerja pada paras pinggang"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Pelindung telinga",
+      "a_label": "BETUL",
+      "a": "Penyumbat telinga dipakai di telinga yang nampak dalam video.",
+      "b_label": "INGAT",
+      "b": "Telinga sebelah lagi tak nampak. Pastikan kedua-dua belah dipakai.",
+      "why": "Tahap bunyi di sini tak dapat diukur dari video. Kalau kawasan ini wajib pelindung telinga, pakai sepanjang masa."
+    },
+    {
+      "title": "Sarung tangan dan gelang",
+      "a_label": "BETUL",
+      "a": "Sarung tangan dipakai semasa susun part ke dalam kotak.",
+      "b_label": "SALAH",
+      "b": "Ada gelang di pergelangan tangan. Tanggalkan barang kemas sebelum mula kerja.",
+      "why": "Barang kemas boleh tersangkut pada mesin, kotak atau troli. Tepi part logam pula boleh tajam."
+    },
+    {
+      "title": "Kerja di paras lantai",
+      "a_label": "PERHATI",
+      "a": "Pekerja duduk rendah di lantai dan membongkok ke kotak yang diletak di bawah.",
+      "b_label": "BETUL",
+      "b": "Letak kotak atas meja atau troli pada paras pinggang. Kalau perlu duduk, guna bangku.",
+      "why": "Duduk mencangkung atau membongkok lama tekan lutut dan belakang. Bangun dari posisi rendah juga mudah hilang imbangan."
+    },
+    {
+      "title": "Garisan kuning di lantai",
+      "a_label": "PERHATI",
+      "a": "Pekerja duduk betul-betul di sebelah garisan kuning di lantai.",
+      "b_label": "BETUL",
+      "b": "Kerja di luar laluan. Jangan biar kaki, kotak atau barang melepasi garisan kuning.",
+      "why": "Garisan kuning biasanya tanda laluan orang dan troli. Orang yang duduk rendah susah dilihat dan mudah dilanggar."
+    }
+  ],
+  "end_points": [
+    "Pakai penyumbat telinga di kedua-dua belah",
+    "Tanggalkan gelang dan barang kemas",
+    "Pakai sarung tangan bila pegang part",
+    "Kerja pada paras pinggang, elak mencangkung lama",
+    "Jangan duduk atau letak barang di laluan"
+  ]
+}

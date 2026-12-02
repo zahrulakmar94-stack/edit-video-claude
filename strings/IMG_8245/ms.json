@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "BAHAYA",
+      "text": "Tangan ke acuan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan di butang"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Gelang dekat mesin"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Tangan ke acuan lagi"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan keluar sebelum tekan"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Tangan masuk ke acuan",
+      "a_label": "BAHAYA",
+      "a": "Tangan masuk ke kawasan acuan untuk letak atau ambil part.",
+      "b_label": "BETUL",
+      "b": "Tangan masuk hanya bila mesin berhenti sepenuhnya. Keluarkan tangan sebelum tekan butang.",
+      "why": "Video tak tunjuk sama ada mesin dihalang daripada bergerak. Acuan tekan boleh hancurkan jari dalam sekelip mata."
+    },
+    {
+      "title": "Tangan di butang",
+      "a_label": "KENAL",
+      "a": "Kotak kawalan dengan dua butang di depan pekerja. Kedua-dua tangan di atasnya.",
+      "b_label": "BETUL",
+      "b": "Kedua-dua tangan di butang semasa mesin bergerak. Tangan jauh dari acuan.",
+      "why": "Video tak tunjuk sama ada mesin hanya jalan bila dua butang ditekan serentak. Tanya penyelia fungsi setiap butang."
+    },
+    {
+      "title": "Sarung tangan dan gelang",
+      "a_label": "BETUL",
+      "a": "Sarung tangan dipakai semasa letak part.",
+      "b_label": "SALAH",
+      "b": "Ada gelang tali di pergelangan tangan. Tanggalkan barang kemas sebelum kerja di mesin.",
+      "why": "Gelang atau tali boleh tersangkut pada acuan atau bahagian bergerak dan tarik tangan masuk."
+    },
+    {
+      "title": "Guna alat, bukan jari",
+      "a_label": "PERHATI",
+      "a": "Setiap kitaran, tangan masuk ke acuan untuk letak dan ambil part.",
+      "b_label": "BETUL",
+      "b": "Kalau disediakan, guna penyepit atau alat magnet. Tanya penyelia alat yang sesuai.",
+      "why": "Lagi kerap tangan masuk ke acuan, lagi tinggi risiko. Alat tangan jauhkan jari dari bahagian yang menekan."
+    }
+  ],
+  "end_points": [
+    "Tangan keluar dari acuan sebelum tekan butang",
+    "Kenal fungsi setiap butang di kotak kawalan",
+    "Tanggalkan gelang dan barang kemas",
+    "Guna penyepit atau alat magnet kalau ada",
+    "Pakai sarung tangan bila pegang part"
+  ]
+}

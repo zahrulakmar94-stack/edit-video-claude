@@ -1,0 +1,81 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "SELAMAT",
+      "text": "Penyumbat telinga dipakai"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Tangan atas acuan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tekan butang hijau"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Acuan atas turun"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Tangan ke acuan lagi"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan keluar sebelum tekan"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Penyumbat telinga dan anting",
+      "a_label": "BETUL",
+      "a": "Penyumbat telinga dipakai.",
+      "b_label": "SALAH",
+      "b": "Ada anting-anting di telinga. Tanggalkan barang kemas sebelum kerja di mesin.",
+      "why": "Barang kemas boleh tersangkut pada mesin atau alat. Penyumbat telinga lindungi pendengaran daripada bunyi mesin tekan."
+    },
+    {
+      "title": "Tangan di atas acuan",
+      "a_label": "BAHAYA",
+      "a": "Tangan diletak rata di atas acuan bawah, terus di bawah acuan atas.",
+      "b_label": "BETUL",
+      "b": "Tangan masuk hanya bila mesin berhenti sepenuhnya. Keluarkan tangan sebelum tekan butang.",
+      "why": "Video tak tunjuk sama ada mesin dihalang daripada bergerak. Acuan tekan boleh hancurkan jari dalam sekelip mata."
+    },
+    {
+      "title": "Butang hijau dan merah",
+      "a_label": "KENAL",
+      "a": "Tangan tekan butang hijau. Butang merah ada di bawahnya.",
+      "b_label": "BETUL",
+      "b": "Tahu butang mana untuk henti mesin. Tangan sebelah lagi juga mesti jauh dari acuan.",
+      "why": "Video tak tunjuk sama ada mesin perlu dua tangan untuk jalan. Tanya penyelia fungsi setiap butang."
+    },
+    {
+      "title": "Acuan atas turun",
+      "a_label": "BAHAYA",
+      "a": "Acuan atas turun dan menekan bahan pada acuan bawah.",
+      "b_label": "BETUL",
+      "b": "Pastikan kedua-dua tangan keluar dan jauh dari acuan sebelum tekan butang.",
+      "why": "Satu kitaran tekan berlaku dalam sekelip mata. Tangan yang masih di bawah tak sempat ditarik keluar."
+    },
+    {
+      "title": "Guna alat, bukan jari",
+      "a_label": "PERHATI",
+      "a": "Setiap kitaran, tangan masuk ke acuan untuk letak dan ambil part.",
+      "b_label": "BETUL",
+      "b": "Kalau disediakan, guna penyepit atau alat magnet. Tanya penyelia alat yang sesuai.",
+      "why": "Lagi kerap tangan masuk ke acuan, lagi tinggi risiko. Alat tangan jauhkan jari dari bahagian yang menekan."
+    }
+  ],
+  "end_points": [
+    "Tangan keluar dari acuan sebelum tekan butang",
+    "Kenal fungsi butang hijau dan merah",
+    "Tanggalkan anting dan barang kemas",
+    "Pakai penyumbat telinga sepanjang masa",
+    "Guna penyepit atau alat magnet kalau ada"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "SELAMAT",
+      "text": "Penutup telinga dipakai"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Tangan di bawah penebuk"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Bekas bahan dekat badan"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tekan butang hijau"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan keluar sebelum tekan"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Penutup telinga",
+      "a_label": "BETUL",
+      "a": "Penutup telinga (earmuff) dipakai, menutup kedua-dua belah telinga.",
+      "b_label": "INGAT",
+      "b": "Pastikan kusyen rapat ke kepala. Jangan selit rambut atau topi di bawahnya.",
+      "why": "Bunyi mesin tekan kuat dan berulang. Pendengaran yang rosak tak boleh pulih."
+    },
+    {
+      "title": "Tangan di bawah penebuk",
+      "a_label": "BAHAYA",
+      "a": "Tangan letak bahan di acuan bawah, terus di bawah penebuk.",
+      "b_label": "BETUL",
+      "b": "Letak bahan, keluarkan tangan, baru tekan butang. Guna penyepit kalau disediakan.",
+      "why": "Video tak tunjuk sama ada mesin dihalang daripada bergerak. Penebuk turun dengan kuat dan boleh hancurkan jari."
+    },
+    {
+      "title": "Bekas bahan dekat mesin",
+      "a_label": "BETUL",
+      "a": "Bekas bahan diletak dekat mesin, senang dicapai tanpa membongkok.",
+      "b_label": "INGAT",
+      "b": "Jangan isi terlalu penuh. Angkat bekas berat dengan dua tangan dan lutut bengkok.",
+      "why": "Bekas yang jauh atau rendah buat pekerja membongkok dan memusing badan beratus kali setiap syif."
+    },
+    {
+      "title": "Butang kawalan",
+      "a_label": "KENAL",
+      "a": "Tangan di butang hijau di sebelah bekas bahan.",
+      "b_label": "BETUL",
+      "b": "Pastikan tangan sebelah lagi juga keluar dari acuan sebelum mesin bergerak.",
+      "why": "Video tak tunjuk sama ada mesin perlu dua tangan untuk jalan. Tanya penyelia fungsi setiap butang."
+    }
+  ],
+  "end_points": [
+    "Pakai penutup telinga sepanjang masa",
+    "Tangan keluar dari acuan sebelum tekan butang",
+    "Letak bekas bahan dekat, pada paras pinggang",
+    "Kenal fungsi setiap butang",
+    "Guna penyepit kalau disediakan"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Wayar di lantai"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Jam dan gelang semasa kerja"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Tutup kotak guna pita"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Angkat kotak siap"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Susun kotak di lantai"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Angkat dan susun dengan betul"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Wayar di lantai",
+      "a_label": "PERHATI",
+      "a": "Wayar hitam melintang di lantai dekat tempat kerja.",
+      "b_label": "BETUL",
+      "b": "Kemas wayar ke tepi atau tutup dengan penutup kabel. Lapor kalau wayar melintang di laluan.",
+      "why": "Wayar di lantai senang buat orang tersadung, lebih-lebih lagi bila tangan bawa kotak dan tak nampak kaki."
+    },
+    {
+      "title": "Jam dan gelang",
+      "a_label": "SALAH",
+      "a": "Jam tangan dan gelang dipakai semasa kerja.",
+      "b_label": "BETUL",
+      "b": "Tanggalkan jam, gelang dan cincin sebelum mula kerja. Simpan di loker.",
+      "why": "Barang kemas boleh tersangkut pada tepi kotak, pita atau mesin dan tarik tangan."
+    },
+    {
+      "title": "Dispenser pita",
+      "a_label": "PERHATI",
+      "a": "Dispenser pita ada bilah pemotong bergerigi di hujungnya.",
+      "b_label": "BETUL",
+      "b": "Pegang pada pemegang dan jauhkan jari dari bilah. Letak dengan bilah tak menghala ke orang.",
+      "why": "Bilah dispenser tajam. Jari selalu terluka bila tangan lalu di depan bilah semasa tarik dan potong pita."
+    },
+    {
+      "title": "Angkat kotak",
+      "a_label": "BETUL",
+      "a": "Kotak dipegang dengan dua tangan, rapat dengan badan.",
+      "b_label": "INGAT",
+      "b": "Bengkokkan lutut, belakang lurus. Kotak berat atau besar, minta kawan tolong.",
+      "why": "Video tak tunjuk berat kotak. Angkat sambil membongkok dan memusing badan boleh cederakan belakang."
+    },
+    {
+      "title": "Susun kotak di lantai",
+      "a_label": "PERHATI",
+      "a": "Pekerja tunduk dari pinggang untuk susun kotak di paras lantai.",
+      "b_label": "BETUL",
+      "b": "Bengkokkan lutut, atau susun kotak atas palet supaya tak perlu tunduk terlalu rendah.",
+      "why": "Tunduk berulang kali dengan kaki lurus beri tekanan besar pada belakang bawah."
+    }
+  ],
+  "end_points": [
+    "Kemas wayar dari lantai dan laluan",
+    "Tanggalkan jam, gelang dan cincin",
+    "Jauhkan jari dari bilah dispenser pita",
+    "Angkat kotak rapat ke badan, lutut bengkok",
+    "Susun kotak atas palet, bukan terus di lantai"
+  ]
+}

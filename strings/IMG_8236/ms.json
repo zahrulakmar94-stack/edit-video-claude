@@ -1,0 +1,69 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "SELAMAT",
+      "text": "Bungkus washer pakai PPE"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Alat tajam di atas meja"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Susun washer atas meja"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Bakul washer di tepi meja"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Kemas meja, angkat dengan betul"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Telinga dan tangan dilindungi",
+      "a_label": "BETUL",
+      "a": "Pekerja ini pakai penyumbat telinga dan sarung tangan semasa bungkus washer.",
+      "b_label": "INGAT",
+      "b": "Pakai penyumbat di kedua-dua belah telinga. Tukar sarung tangan yang koyak.",
+      "why": "Bunyi bising setiap hari rosakkan pendengaran sedikit demi sedikit. Tepi washer pula boleh luka jari."
+    },
+    {
+      "title": "Pisau dan dispenser pita",
+      "a_label": "PERHATI",
+      "a": "Dispenser pita dan alat yang nampak seperti pisau pemotong diletak di tepi meja kerja.",
+      "b_label": "BETUL",
+      "b": "Tutup mata pisau selepas guna. Letak alat tajam di satu tempat, jauh dari kawasan susun.",
+      "why": "Mata pisau yang terbuka dan bilah dispenser pita mudah luka tangan yang bergerak laju di atas meja."
+    },
+    {
+      "title": "Washer bertabur atas meja",
+      "a_label": "PERHATI",
+      "a": "Banyak washer bertabur di atas meja, ada yang dekat tepi meja.",
+      "b_label": "BETUL",
+      "b": "Susun washer dalam dulang atau bekas. Kutip terus yang jatuh ke lantai.",
+      "why": "Washer yang jatuh ke lantai boleh buat orang tergelincir. Washer bertabur juga senang tercampur jenis."
+    },
+    {
+      "title": "Bakul washer yang berat",
+      "a_label": "INGAT",
+      "a": "Bakul oren penuh dengan washer logam. Bakul macam ini berat.",
+      "b_label": "BETUL",
+      "b": "Angkat rapat ke badan, lutut bengkok, belakang lurus. Kalau berat, minta kawan tolong.",
+      "why": "Video tak tunjuk berat bakul. Angkat bakul berat sambil membongkok atau memusing badan boleh cederakan belakang."
+    }
+  ],
+  "end_points": [
+    "Pakai penyumbat telinga dan sarung tangan",
+    "Tutup mata pisau dan simpan alat tajam",
+    "Kutip washer yang jatuh ke lantai",
+    "Susun washer dalam dulang atau bekas",
+    "Angkat bakul berat dengan lutut bengkok"
+  ]
+}
