@@ -1,0 +1,12 @@
+{
+  "video": "IMG_8234.MOV",
+  "segments": [
+    {"start": 0.0, "end": 1.0, "pill": "amber", "freeze": {"box": [1005, 165, 1135, 315], "ring": "green", "dur": 5.5, "a": ["green", "check"], "b": ["blue", null]}},
+    {"start": 1.0, "end": 3.0, "pill": "green", "freeze": {"box": [850, 740, 1270, 990], "ring": "green", "dur": 5.5, "a": ["green", "check"], "b": ["blue", null]}},
+    {"start": 3.0, "end": 5.0, "pill": "red", "freeze": {"box": [870, 690, 1000, 810], "ring": "red", "dur": 6.0, "a": ["red", "cross"], "b": ["green", "check"]}},
+    {"start": 5.0, "end": 6.0, "pill": "blue", "freeze": {"box": [1100, 795, 1910, 1075], "ring": "green", "dur": 6.0, "a": ["green", "check"], "b": ["blue", null]}},
+    {"start": 6.0, "end": 8.0, "pill": "amber", "freeze": {"box": [1570, 0, 1920, 1080], "ring": "amber", "dur": 6.0, "a": ["amber", "bang"], "b": ["green", "check"]}},
+    {"start": 8.0, "end": null, "pill": "blue", "freeze": null}
+  ],
+  "end_colors": ["blue", "green", "red", "amber", "amber"]
+}

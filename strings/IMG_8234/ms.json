@@ -1,0 +1,53 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {"tag": "PERHATI", "text": "Kawasan pembungkusan washer"},
+    {"tag": "SELAMAT", "text": "Susun washer pakai sarung tangan"},
+    {"tag": "BAHAYA", "text": "Jam tangan dekat conveyor"},
+    {"tag": "INGAT", "text": "Bakul reject di bawah conveyor"},
+    {"tag": "PERHATI", "text": "Kipas dekat conveyor"},
+    {"tag": "INGAT", "text": "Pakai PPE, tanggalkan jam"}
+  ],
+  "freezes": [
+    {
+      "title": "Pelindung telinga",
+      "a_label": "BETUL", "a": "Penyumbat telinga dipakai di telinga kanan.",
+      "b_label": "INGAT", "b": "Telinga kiri tak nampak dalam video. Pakai di kedua-dua belah dan pastikan masuk betul-betul.",
+      "why": "Tahap bunyi di sini tak dapat diukur dari video. Kalau kawasan ini wajib pelindung telinga, pakai sepanjang masa. Pendengaran yang rosak tak boleh pulih."
+    },
+    {
+      "title": "Sarung tangan untuk washer",
+      "a_label": "BETUL", "a": "Sarung tangan dipakai semasa susun washer. Tangan terlindung daripada tepi yang tajam.",
+      "b_label": "INGAT", "b": "Tukar sarung tangan yang koyak atau berminyak. Sarung tangan kain jangan dekat bahagian yang berputar.",
+      "why": "Tepi washer logam boleh tajam. Luka kecil di jari mudah berlaku bila susun washer banyak kali sehari."
+    },
+    {
+      "title": "Jam tangan semasa kerja",
+      "a_label": "SALAH", "a": "Jam tangan dipakai semasa tangan bekerja di atas conveyor.",
+      "b_label": "BETUL", "b": "Tanggalkan jam, cincin dan gelang sebelum mula kerja. Simpan di loker.",
+      "why": "Video tak tunjuk sama ada belt sedang bergerak. Kalau bergerak, jam atau sarung tangan boleh tersangkut di roller dan tarik tangan masuk."
+    },
+    {
+      "title": "Asingkan barang reject",
+      "a_label": "BETUL", "a": "Washer untuk replating diletak dalam bakul berlabel. Barang baik dan reject tak bercampur.",
+      "b_label": "INGAT", "b": "Jangan isi bakul sampai penuh. Angkat dengan lutut bengkok dan belakang lurus, atau minta kawan tolong.",
+      "why": "Bakul penuh washer logam memang berat. Angkat dari bawah conveyor sambil membongkok boleh cederakan belakang."
+    },
+    {
+      "title": "Kipas di tepi conveyor",
+      "a_label": "PERHATI", "a": "Kipas berdiri diletak rapat dengan conveyor. Gril pelindung ada.",
+      "b_label": "BETUL", "b": "Jangan masukkan jari atau barang ke dalam gril. Pastikan wayar kipas tak melintang di laluan.",
+      "why": "Wayar kipas tak nampak dalam video. Wayar di lantai boleh buat orang tersadung, dan gril yang rosak boleh cederakan jari."
+    }
+  ],
+  "end_points": [
+    "Pakai penyumbat telinga di kedua-dua belah telinga",
+    "Pakai sarung tangan bila pegang washer",
+    "Tanggalkan jam dan barang kemas sebelum kerja",
+    "Angkat bakul berat dengan lutut bengkok",
+    "Jauhkan jari dan wayar dari kipas"
+  ]
+}

@@ -1,0 +1,7 @@
+output/
+source_videos/
+work/
+*.mp4
+*.mov
+*.MOV
+__pycache__/
