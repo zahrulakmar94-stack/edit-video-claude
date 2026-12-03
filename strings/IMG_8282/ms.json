@@ -1,0 +1,81 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Pasang cangkuk pada bakul"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Bakul mula diangkat"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Bakul naik tinggi"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Gerakkan bakul perlahan"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Turunkan bakul ke lantai"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Jauh dari bawah beban"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Pasang cangkuk rantai",
+      "a_label": "PERHATI",
+      "a": "Tangan pasang cangkuk rantai pada bakul sambil pegang alat kawalan kren.",
+      "b_label": "BETUL",
+      "b": "Semua cangkuk masuk betul dan selak tertutup. Tangan keluar dari rantai sebelum angkat.",
+      "why": "Video tak tunjuk sama ada selak cangkuk tertutup. Cangkuk yang terlepas boleh jatuhkan bakul, dan jari boleh tersepit bila rantai tegang."
+    },
+    {
+      "title": "Alat kawalan kren",
+      "a_label": "KENAL",
+      "a": "Alat kawalan gantung untuk naik, turun dan gerak kren. Kenal butang E-STOP sebelum guna.",
+      "b_label": "BETUL",
+      "b": "Uji butang sebelum angkat. Angkat sedikit dulu, berhenti, semak bakul stabil, baru naik.",
+      "why": "Video tak tunjuk butang E-STOP pada alat kawalan ini. Tanya penyelia di mana butang henti dan cara gunanya."
+    },
+    {
+      "title": "Tangan pada beban tergantung",
+      "a_label": "SALAH",
+      "a": "Tangan tolak bakul yang tergantung di paras kepala. Badan betul-betul di tepi bawah beban.",
+      "b_label": "BETUL",
+      "b": "Jangan sentuh beban yang sedang naik. Guna tali pandu dan berdiri di luar laluan beban.",
+      "why": "Kalau rantai atau cangkuk gagal, bakul jatuh terus. Bakul besi penuh barang boleh hempap kepala dan bahu."
+    },
+    {
+      "title": "PPE semasa guna kren",
+      "a_label": "BETUL",
+      "a": "Topi keselamatan dan sarung tangan dipakai.",
+      "b_label": "INGAT",
+      "b": "Kasut tak jelas dalam video. Kerja dengan kren perlu kasut keselamatan bertutup.",
+      "why": "Topi keselamatan lindungi kepala dari hentakan kecil, tapi tak boleh tahan bakul yang jatuh. Jangan berdiri bawah beban walau pakai topi."
+    },
+    {
+      "title": "Turunkan bakul",
+      "a_label": "PERHATI",
+      "a": "Bakul besi diturunkan rapat dengan kaki pekerja.",
+      "b_label": "BETUL",
+      "b": "Turunkan perlahan, kaki jauh dari tapak bakul. Lepas cangkuk hanya bila bakul dah duduk stabil.",
+      "why": "Kaki yang tersepit di bawah tapak bakul besi boleh cedera teruk. Video tak tunjuk jenis kasut pekerja."
+    }
+  ],
+  "end_points": [
+    "Jangan berdiri atau letak tangan bawah beban",
+    "Kenal butang E-STOP pada alat kawalan kren",
+    "Semak cangkuk dan selak sebelum angkat",
+    "Kaki jauh bila bakul diturunkan",
+    "Pakai topi, sarung tangan dan kasut keselamatan"
+  ]
+}
