@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Lifting the parts bag by crane"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Bag over the furnace pit"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Emptying the bag into the furnace"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Tipping parts into the hopper"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Bin starts to tilt"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Stand to the side, use the crane"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Hand on a hanging load",
+      "a_label": "DANGER",
+      "a": "The worker reaches out to a heavy bag hanging over the furnace pit.",
+      "b_label": "RIGHT",
+      "b": "Let the bag stop swinging first. Use a tag line and stand to the side, not in the bag's path.",
+      "why": "A swinging bag can hit you or push you toward the pit edge. If the chain fails, the bag drops straight down."
+    },
+    {
+      "title": "Furnace pit edge",
+      "a_label": "WATCH",
+      "a": "The worker stands right at the edge of the open furnace pit, hand on the chain.",
+      "b_label": "RIGHT",
+      "b": "Stay back from the pit edge. Cover the pit when not in use. Know if the furnace is hot before you go near.",
+      "why": "The video doesn't show the furnace temperature. An open pit is a fall hazard, and hot furnace walls can burn."
+    },
+    {
+      "title": "PPE when loading the furnace",
+      "a_label": "RIGHT",
+      "a": "Hard hat, face mask, gloves and long sleeves are worn.",
+      "b_label": "REMEMBER",
+      "b": "Dust rises when the bag is emptied. Make sure the mask fits tight. Safety shoes aren't clear in the video.",
+      "why": "Metal parts dropping into the furnace stir up dust. Hot material can burn bare skin."
+    },
+    {
+      "title": "Tilting bin",
+      "a_label": "WATCH",
+      "a": "The worker's hand is on a steel bin that is tilting to pour out parts.",
+      "b_label": "RIGHT",
+      "b": "Tilt the bin with the crane only. Take your hand off the bin's edge before it moves.",
+      "why": "A full bin of parts is heavy and can swing suddenly. A hand can get caught between the bin and the hopper."
+    },
+    {
+      "title": "Standing aside while pouring",
+      "a_label": "RIGHT",
+      "a": "The worker stands to the side, away from the hopper, working the crane with both hands.",
+      "b_label": "REMEMBER",
+      "b": "Don't stand in front of the hopper while pouring. Parts can bounce out.",
+      "why": "Parts pouring fast can fly out. Standing to the side lowers the chance of being hit."
+    }
+  ],
+  "end_points": [
+    "Never reach for a hanging load",
+    "Stay back from an open furnace pit",
+    "Tilt bins with the crane, not your hands",
+    "Stand to the side of the hopper when pouring",
+    "Wear a hard hat, mask, gloves and safety shoes"
+  ]
+}

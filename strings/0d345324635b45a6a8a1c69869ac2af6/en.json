@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Working near the coil reel"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Coil lifted by crane"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Hanging load close to the body"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Fitting a new reel"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Hands near the reel"
+    },
+    {
+      "tag": "SAFE",
+      "text": "Full PPE on"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Drive chain near the hands",
+      "a_label": "WATCH",
+      "a": "The worker leans over the rail with hands near the reel's drive chain.",
+      "b_label": "RIGHT",
+      "b": "Stop the machine before your hands go near a chain or sprocket. Don't lean over the guard rail.",
+      "why": "The video doesn't show if the machine is running. A moving chain and sprocket can pull in gloves and fingers."
+    },
+    {
+      "title": "Wire coil hanging",
+      "a_label": "DANGER",
+      "a": "A heavy wire coil hangs from the crane, right next to the worker's body.",
+      "b_label": "RIGHT",
+      "b": "Stand outside the load's path. Move the crane slowly and keep the coil from swinging toward you.",
+      "why": "A swinging coil can hit you or pin you against the machine. If the chain slips, the coil drops straight down."
+    },
+    {
+      "title": "Chain on the floor",
+      "a_label": "WATCH",
+      "a": "A lifting chain is left on the floor where people walk.",
+      "b_label": "RIGHT",
+      "b": "Hang the chain back in its place after use. Keep walkways clear of chains and wire.",
+      "why": "A chain on the floor trips people, especially when they're watching a load overhead."
+    },
+    {
+      "title": "Turning the reel by hand",
+      "a_label": "WATCH",
+      "a": "The worker's hand is on a steel bar to turn the coil reel.",
+      "b_label": "RIGHT",
+      "b": "Make sure the machine is stopped and locked out before turning the reel. Keep hands out of the gaps between the reel arms.",
+      "why": "The video doesn't show if the machine is locked out. If the reel turns suddenly, a hand can get caught between the arms."
+    },
+    {
+      "title": "PPE in the wire area",
+      "a_label": "RIGHT",
+      "a": "Hard hat, face mask and gloves are worn.",
+      "b_label": "REMEMBER",
+      "b": "Wire ends are sharp and stiff. Wear leather or cut-resistant gloves when handling wire.",
+      "why": "A wire end can spring loose and whip your hand or face. Safety shoes aren't clear in the video."
+    }
+  ],
+  "end_points": [
+    "Stop the machine before hands go near the chain or reel",
+    "Don't stand next to a hanging coil",
+    "Hang chains up, don't leave them on the floor",
+    "Lock out the machine before turning the reel by hand",
+    "Wear cut-resistant gloves for wire"
+  ]
+}

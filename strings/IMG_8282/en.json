@@ -1,0 +1,81 @@
+{
+  "lang": "en",
+  "why_label": "WHY",
+  "end_label": "Summary",
+  "end_title": "For new workers",
+  "pills": [
+    {
+      "tag": "WATCH",
+      "text": "Hooking up the bin"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Bin starts to lift"
+    },
+    {
+      "tag": "DANGER",
+      "text": "Bin goes up high"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Move the bin slowly"
+    },
+    {
+      "tag": "WATCH",
+      "text": "Lowering the bin to the floor"
+    },
+    {
+      "tag": "REMEMBER",
+      "text": "Stay clear of the load"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Fitting the chain hooks",
+      "a_label": "WATCH",
+      "a": "The worker fits chain hooks onto the bin while holding the crane pendant.",
+      "b_label": "RIGHT",
+      "b": "Every hook is fully on and the latch is closed. Hands off the chain before lifting.",
+      "why": "The video doesn't show if the hook latches are closed. A hook that slips can drop the bin, and fingers get caught when the chain goes tight."
+    },
+    {
+      "title": "Crane pendant",
+      "a_label": "KNOW",
+      "a": "The hanging pendant moves the crane up, down and along. Know the E-STOP button before you use it.",
+      "b_label": "RIGHT",
+      "b": "Test the buttons before lifting. Lift a little, stop, check the bin is stable, then go up.",
+      "why": "The video doesn't show an E-STOP button on this pendant. Ask your supervisor where the stop is and how to use it."
+    },
+    {
+      "title": "Hand on a hanging load",
+      "a_label": "WRONG",
+      "a": "A hand pushes the hanging bin at head height. The body is right at the edge under the load.",
+      "b_label": "RIGHT",
+      "b": "Don't touch a load while it's going up. Use a tag line and stand outside the load's path.",
+      "why": "If the chain or hook fails, the bin falls straight down. A full steel bin can crush your head and shoulders."
+    },
+    {
+      "title": "PPE when using the crane",
+      "a_label": "RIGHT",
+      "a": "Hard hat and gloves are worn.",
+      "b_label": "REMEMBER",
+      "b": "The shoes aren't clear in the video. Crane work needs closed safety shoes.",
+      "why": "A hard hat protects from small knocks, not from a falling bin. Never stand under a load, even with a hard hat."
+    },
+    {
+      "title": "Lowering the bin",
+      "a_label": "WATCH",
+      "a": "The steel bin is lowered right next to the worker's feet.",
+      "b_label": "RIGHT",
+      "b": "Lower slowly, feet away from the bin's base. Unhook only when the bin is sitting stable.",
+      "why": "A foot caught under a steel bin's base can be badly injured. The video doesn't show what shoes the worker has."
+    }
+  ],
+  "end_points": [
+    "Never stand or put your hands under a load",
+    "Know the E-STOP on the crane pendant",
+    "Check hooks and latches before lifting",
+    "Keep your feet clear when lowering the bin",
+    "Wear a hard hat, gloves and safety shoes"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "video": "export_1796265601616.cut.mp4",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 14.0,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     700,
+     380,
+     1440,
+     1000
+    ],
+    "ring": "red",
+    "dur": 6.0,
+    "a": [
+     "red",
+     "cross"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 14.0,
+   "end": 27.0,
+   "pill": "red",
+   "freeze": {
+    "box": [
+     560,
+     300,
+     1560,
+     1080
+    ],
+    "ring": "amber",
+    "dur": 6.0,
+    "a": [
+     "amber",
+     "bang"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 27.0,
+   "end": 36.0,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     560,
+     0,
+     1100,
+     1080
+    ],
+    "ring": "green",
+    "dur": 5.5,
+    "a": [
+     "green",
+     "check"
+    ],
+    "b": [
+     "blue",
+     null
+    ]
+   }
+  },
+  {
+   "start": 36.0,
+   "end": 46.0,
+   "pill": "blue",
+   "freeze": {
+    "box": [
+     620,
+     300,
+     1160,
+     680
+    ],
+    "ring": "amber",
+    "dur": 6.0,
+    "a": [
+     "amber",
+     "bang"
+    ],
+    "b": [
+     "green",
+     "check"
+    ]
+   }
+  },
+  {
+   "start": 46.0,
+   "end": 51.0,
+   "pill": "amber",
+   "freeze": {
+    "box": [
+     1180,
+     120,
+     1600,
+     1080
+    ],
+    "ring": "green",
+    "dur": 5.5,
+    "a": [
+     "green",
+     "check"
+    ],
+    "b": [
+     "blue",
+     null
+    ]
+   }
+  },
+  {
+   "start": 51.0,
+   "end": null,
+   "pill": "green",
+   "freeze": null
+  }
+ ],
+ "end_colors": [
+  "red",
+  "amber",
+  "amber",
+  "green",
+  "green"
+ ]
+}

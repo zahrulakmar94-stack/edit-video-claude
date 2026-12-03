@@ -1,0 +1,81 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Angkat beg part dengan kren"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Beg di atas lubang relau"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Kosongkan beg ke relau"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tuang part ke corong"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Bakul mula condong"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Berdiri di tepi, guna kren"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Tangan pada beban tergantung",
+      "a_label": "BAHAYA",
+      "a": "Tangan pekerja hulur ke beg berat yang sedang tergantung atas lubang relau.",
+      "b_label": "BETUL",
+      "b": "Biar beg berhenti berayun dulu. Guna tali pandu dan berdiri di tepi, bukan di laluan beg.",
+      "why": "Beg yang berayun boleh hentam badan atau tolak pekerja ke tepi lubang. Kalau rantai gagal, beg jatuh terus."
+    },
+    {
+      "title": "Tepi lubang relau",
+      "a_label": "PERHATI",
+      "a": "Pekerja berdiri rapat di tepi lubang relau yang terbuka, tangan pada rantai.",
+      "b_label": "BETUL",
+      "b": "Berdiri di luar zon tepi lubang. Tutup lubang bila tak guna. Tahu sama ada relau panas sebelum dekat.",
+      "why": "Video tak tunjuk suhu relau. Lubang terbuka boleh buat orang terjatuh, dan dinding relau panas boleh melecurkan."
+    },
+    {
+      "title": "PPE semasa isi relau",
+      "a_label": "BETUL",
+      "a": "Topi keselamatan, pelitup muka, sarung tangan dan lengan panjang dipakai.",
+      "b_label": "INGAT",
+      "b": "Habuk naik bila beg dikosongkan. Pastikan pelitup muka rapat. Kasut keselamatan tak jelas dalam video.",
+      "why": "Part logam yang jatuh ke dalam relau boleh naikkan habuk. Bahan panas boleh melecurkan kulit yang terdedah."
+    },
+    {
+      "title": "Bakul condong",
+      "a_label": "PERHATI",
+      "a": "Tangan pekerja pada bakul besi yang sedang condong untuk tuang part.",
+      "b_label": "BETUL",
+      "b": "Condongkan bakul guna kren sahaja. Keluarkan tangan dari tepi bakul sebelum ia bergerak.",
+      "why": "Bakul penuh part memang berat dan boleh berpusing tiba-tiba. Tangan boleh tersepit antara bakul dan corong."
+    },
+    {
+      "title": "Berdiri di tepi semasa tuang",
+      "a_label": "BETUL",
+      "a": "Pekerja berdiri di tepi, jauh dari corong, sambil kawal kren dengan dua tangan.",
+      "b_label": "INGAT",
+      "b": "Jangan berdiri depan corong semasa tuang. Part boleh melantun keluar.",
+      "why": "Part yang dituang laju boleh terpelanting. Berdiri di tepi kurangkan risiko kena hentam."
+    }
+  ],
+  "end_points": [
+    "Jangan hulur tangan ke beban tergantung",
+    "Jauhi tepi lubang relau yang terbuka",
+    "Condongkan bakul guna kren, bukan tangan",
+    "Berdiri di tepi corong semasa tuang",
+    "Pakai topi, pelitup, sarung tangan dan kasut keselamatan"
+  ]
+}

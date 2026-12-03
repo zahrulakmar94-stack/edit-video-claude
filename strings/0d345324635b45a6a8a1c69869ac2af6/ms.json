@@ -1,0 +1,81 @@
+{
+  "lang": "ms",
+  "why_label": "KENAPA",
+  "end_label": "Ringkasan",
+  "end_title": "Untuk pekerja baharu",
+  "pills": [
+    {
+      "tag": "PERHATI",
+      "text": "Kerja dekat kekili gegelung"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Gegelung diangkat dengan kren"
+    },
+    {
+      "tag": "BAHAYA",
+      "text": "Beban tergantung dekat badan"
+    },
+    {
+      "tag": "PERHATI",
+      "text": "Pasang kekili baharu"
+    },
+    {
+      "tag": "INGAT",
+      "text": "Tangan dekat kekili"
+    },
+    {
+      "tag": "SELAMAT",
+      "text": "Pakai PPE penuh"
+    }
+  ],
+  "freezes": [
+    {
+      "title": "Rantai pemacu dekat tangan",
+      "a_label": "PERHATI",
+      "a": "Pekerja condong atas rel dan tangan dekat rantai pemacu kekili.",
+      "b_label": "BETUL",
+      "b": "Henti mesin sebelum tangan dekat rantai atau sproket. Jangan condong melepasi rel pengadang.",
+      "why": "Video tak tunjuk sama ada mesin sedang jalan. Rantai dan sproket yang berpusing boleh tarik sarung tangan dan jari."
+    },
+    {
+      "title": "Gegelung wayar tergantung",
+      "a_label": "BAHAYA",
+      "a": "Gegelung wayar berat tergantung pada kren, rapat dengan badan pekerja.",
+      "b_label": "BETUL",
+      "b": "Berdiri di luar laluan beban. Gerakkan kren perlahan, pastikan gegelung tak berayun ke arah badan.",
+      "why": "Gegelung yang berayun boleh hentam atau sepit pekerja pada mesin. Kalau rantai terlepas, gegelung jatuh terus."
+    },
+    {
+      "title": "Rantai di lantai",
+      "a_label": "PERHATI",
+      "a": "Rantai angkat dibiar di lantai, dekat tempat pekerja berjalan.",
+      "b_label": "BETUL",
+      "b": "Gantung rantai di tempatnya selepas guna. Pastikan laluan bersih dari rantai dan wayar.",
+      "why": "Rantai di lantai boleh buat orang tersadung, lebih-lebih lagi bila mata tengok beban di atas."
+    },
+    {
+      "title": "Pusing kekili dengan tangan",
+      "a_label": "PERHATI",
+      "a": "Tangan pekerja pada batang besi untuk pusing kekili gegelung.",
+      "b_label": "BETUL",
+      "b": "Pastikan mesin berhenti dan dikunci sebelum pusing kekili. Tangan jauh dari celah jejari kekili.",
+      "why": "Video tak tunjuk sama ada mesin dikunci. Kalau kekili berpusing tiba-tiba, tangan boleh tersepit antara jejari."
+    },
+    {
+      "title": "PPE di kawasan wayar",
+      "a_label": "BETUL",
+      "a": "Topi keselamatan, pelitup muka dan sarung tangan dipakai.",
+      "b_label": "INGAT",
+      "b": "Hujung wayar tajam dan keras. Pakai sarung tangan kulit atau tahan potong bila pegang wayar.",
+      "why": "Hujung wayar boleh terlepas dan sebat tangan atau muka. Kasut keselamatan tak jelas dalam video."
+    }
+  ],
+  "end_points": [
+    "Henti mesin sebelum tangan dekat rantai atau kekili",
+    "Jangan berdiri dekat gegelung yang tergantung",
+    "Gantung rantai, jangan biar di lantai",
+    "Kunci mesin sebelum pusing kekili dengan tangan",
+    "Pakai sarung tangan tahan potong untuk wayar"
+  ]
+}
